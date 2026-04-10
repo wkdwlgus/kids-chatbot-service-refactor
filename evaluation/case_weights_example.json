@@ -1,0 +1,10 @@
+{
+  "rag": 0.25,
+  "weather_plus": 0.15,
+  "weather": 0.10,
+  "web_event": 0.10,
+  "cafe_review": 0.10,
+  "fallback": 0.10,
+  "map": 0.10,
+  "no_tool": 0.10
+}
